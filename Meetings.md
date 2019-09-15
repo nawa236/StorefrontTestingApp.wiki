@@ -7,6 +7,7 @@
 * Team learned about general desired features
 * Team discussed potential challenges of the project
 * Team discussed where we believed to be the best starting point
+* Team discussed individual strengths to begin determining distribution of labor
 
 ## Attributions
 * Seanna created a shared google drive for the group and uploaded her meeting notes
