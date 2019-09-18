@@ -43,7 +43,7 @@
 * Michael kept meeting notes
 
 ## Artifacts
-* User stories:
+* User stories: https://github.com/nawa236/StorefrontTestingApp/wiki/User-Stories
 
 ## Direction
 * Team will continue to write user storie
