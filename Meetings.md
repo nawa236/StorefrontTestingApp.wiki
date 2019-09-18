@@ -27,3 +27,28 @@
 * Team will begin formalizing the Project Plan (due by 9/27)
 
 <br/>
+
+# 9/18/2019
+
+## Meeting Minutes
+* Team held a meeting with for 1 hour
+* Team reviewed the user stories written by team members
+* Team decided which of the user stories to use for the assignment
+* Team reviewed the requirements for the project plan and discussed various assignment criteria
+
+
+## Attributions
+* Team members wrote user stories
+* Seanna finalized the memo
+* Michael kept meeting notes
+
+## Artifacts
+* User stories:
+
+## Direction
+* Team will continue to write user storie
+* Team will assign story points and priority values to the user stories
+* Team will begin drafting the Project Plan
+* Team will meet again within a week
+
+<br/>
