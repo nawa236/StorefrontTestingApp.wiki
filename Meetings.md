@@ -46,7 +46,7 @@
 * User stories: https://github.com/nawa236/StorefrontTestingApp/wiki/User-Stories
 
 ## Direction
-* Team will continue to write user storie
+* Team will continue to write user stories
 * Team will assign story points and priority values to the user stories
 * Team will begin drafting the Project Plan
 * Team will meet again within a week
