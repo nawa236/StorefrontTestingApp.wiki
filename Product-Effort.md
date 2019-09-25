@@ -1,0 +1,25 @@
+## Time Invested
+
+### Seanna Lea LoBue
+* Customer Meeting (9/13/19) - 1.5 Hours
+* Team Meeting (9/18/19) - 1 Hour
+* User Stories Design - 1 Hour
+* Project Plan Design - 6 Hours
+### Michael Murray 
+* Customer Meeting (9/13/19) - 1.5 Hours
+* Team Meeting (9/18/19) - 1 Hour
+* User Stories Design - 2 Hours
+* Project Plan Design - 6 Hours
+### Eric Prewitt
+* Customer Meeting (9/13/19) - 1.5 Hours
+* Team Meeting (9/18/19) - 1 Hour
+* User Stories Design - 1 Hour
+* Project Plan Design - 3 Hours
+### Nicholas Wade 
+* Customer Meeting (9/13/19) - 1.5 Hours
+* Team Meeting (9/18/19) - 1 Hour
+* Project Plan Design - 2 Hours
+### Kee West
+* Customer Meeting (9/13/19) - 1.5 Hours
+* Team Meeting (9/18/19) - 1 Hour
+* Project Plan Design - 2 Hours
