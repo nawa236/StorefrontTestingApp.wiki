@@ -1,5 +1,5 @@
 # Nick Wade's Dev Blog
-##September 24, 2019
+## September 24, 2019
     Working on project plan.
-##September 26, 2019
+## September 26, 2019
     Working on project plan.
