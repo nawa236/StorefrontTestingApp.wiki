@@ -1,2 +1,5 @@
+### 7 October 2019
+I created a PHP script to programmatically build the different database tables. There are currently 9 tables, which include six tables to handle storefront operations (product, category, size, color, customer, authentication and orders). The remaining tables are for bug creation and administration. The next steps are to populate the database tables, build the login and registration pages, and then modify the initial index file to include these new updates. Once the initial website functionality is completed, we will move onto the creation of bugs and the building of the bug assignment framework.
+
 ### 14 September 2019
 Our initial meeting with the customer was on Friday, September 13, 2019. It is pretty clear that one of the biggest challenges for this project is that the scope is relatively large. The first step is to build a database driven website that incorporates at least the basics of web store technology. While everyone on the team has built websites and some of us have taken the web programming course, most of us have not built something with this scope and level of complexity.
