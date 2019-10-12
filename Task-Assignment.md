@@ -1,7 +1,7 @@
 Please review the list below. If there is something missing, please add additional entries. Initial this list to indicate what section you are working on.
 
-Current Sprint: Sprint 1, ends October 13
-Expected deliverables: Basic Website Creation, Database Creation, Login and Account Registration
+**Current Sprint:** Sprint 1, ends October 13
+**Expected deliverables:** Basic Website Creation, Database Creation, Login and Account Registration
 
 ### Online Storefront
 Account Creation (Points: 5)
