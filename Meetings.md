@@ -49,6 +49,54 @@
 * Team will continue to write user stories
 * Team will assign story points and priority values to the user stories
 * Team will begin drafting the Project Plan
-* Team will meet again within a week
+
+<br/>
+
+# 10/13/2019
+
+## Meeting Minutes
+* Team held a meeting with for 1.5 hour
+* Team reviewed code that had been written
+* Team discussed best plan going forward for module integration
+* Team discussed needs for the architecture assignment
+* Team made assignment for workload for the architecture assignment
+
+
+## Attributions
+* Team demoed code they wrote
+* Members showed what aspects they had worked on for architecture assignment
+* Michael kept meeting notes
+
+## Artifacts
+* User stories: https://www.cs.uky.edu/~memu225/StorefrontTestingApp/productList.php
+
+## Direction
+* Team will continue coding
+* Team will continue working on architecture assignment
+* Team will meet again with customer 10/17/19
+
+<br/>
+
+# 10/17/2019
+
+## Meeting Minutes
+* Team met with Ben Fox (customer) 0.5 hours over Skype
+* Team explained overview of progress
+* Team demoed modules that were close to finished
+* Team asked questions
+
+
+## Attributions
+* Michael showed off Product List
+* Eric explained methods of registration and login
+* Michael kept meeting notes
+
+## Artifacts
+* No additional
+
+## Direction
+* Team will continue coding
+* Team will continue working on architecture assignment
+* Team will again within a week
 
 <br/>
