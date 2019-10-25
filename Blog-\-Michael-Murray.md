@@ -8,3 +8,7 @@ Over the course of the previous weekend and this week, our team has been primari
 
 ### 10/9/19
 Over the past few days I've been steadily learning php and the inclusion of jquery, ajax, sql into the mix. This has been all so that I could make the product list page. I have finished a basic version with all product elements drawn from a database that belongs to me on the uk cs server, that is interactive with the filtering selections of the user in realtime. I plan on working more on the hooks with other team member pages, but I'm very satisfied with how it has turned out considering all of these skills were non-existent a week ago.
+
+### 10/25/19
+I have previously added a connection with the product display page and fixed the ability for searches to be queried from pages that arent the product list page. The big announcement is the transition of the program files being run on a vm I have root control over. As such the address for all programs should now be able to remain static for the remainder of the project.
+http://172.31.147.179/StorefrontTestingApp/productList.php
