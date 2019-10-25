@@ -1,3 +1,3 @@
 # Example pages
 
-* [Mock Product List Page](https://www.cs.uky.edu/~memu225/StorefrontTestingApp/productList.php)
+* [Mock Product List Page](http://172.31.147.179/StorefrontTestingApp/productList.php)
