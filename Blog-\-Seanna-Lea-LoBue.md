@@ -1,3 +1,6 @@
+### 31 October 2019
+I updated the buildDatabase.php to be a class, and made the requested changes to the authentication database for Eric. I tested that in my local environment by wiping my entire database and rebuilding it via the index.php file. There was a lot of back and forth before I was able to get everything put together within the class, so it would function as expected in the index file. Debugging php is still not my most favorite programming thing ever, but I am getting better at reading the error messages.
+
 ### 7 October 2019
 I created a PHP script to programmatically build the different database tables. There are currently 9 tables, which include six tables to handle storefront operations (product, category, size, color, customer, authentication and orders). The remaining tables are for bug creation and administration. The next steps are to populate the database tables, build the login and registration pages, and then modify the initial index file to include these new updates. Once the initial website functionality is completed, we will move onto the creation of bugs and the building of the bug assignment framework.
 
