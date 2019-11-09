@@ -12,3 +12,6 @@ Over the past few days I've been steadily learning php and the inclusion of jque
 ### 10/25/19
 I have previously added a connection with the product display page and fixed the ability for searches to be queried from pages that arent the product list page. The big announcement is the transition of the program files being run on a vm I have root control over. As such the address for all programs should now be able to remain static for the remainder of the project.
 http://172.31.147.179/StorefrontTestingApp/productList.php
+
+### 11/9/19
+I added a number of things since my last entry, products displayed are driven by the finalized database, product page handles the product permutations (different size/color/sku of items) items can be added to the cart, order history can be viewed. We recently moved over to another vm, this time no VPN is required making it easier to share with the client as well as all of our team members can access it simultaneously, meaning we can have a centralized database we all can work from instead of relying of recreating specific elements when testing another member's code. While I still have a few polishing tasks to do, I'm getting close to being able to start on the bug side of the project which I'm excited for.
