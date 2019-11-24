@@ -97,6 +97,55 @@
 ## Direction
 * Team will continue coding
 * Team will continue working on architecture assignment
+* Team will again within 2 weeks
+
+<br/>
+
+
+# 11/1/2019
+
+## Meeting Minutes
+* Team went over current efforts
+* Team reviewed upcoming work
+* Team expressed trouble areas
+
+
+## Attributions
+* Michael showed off past orders and product page
+* Eric demonstrated updates to login/registration
+* Seanna redesigned database building
+* Michael kept meeting notes
+
+## Artifacts
+* No additional
+
+## Direction
+* Team will continue coding
+* Team will again within a week
+
+<br/>
+
+# 11/15/2019
+
+## Meeting Minutes
+* Team went over current efforts
+* Team reviewed upcoming work
+* Team expressed trouble areas
+
+
+## Attributions
+* Michael showed off first bug designs
+* Eric showed off first time account settings
+* Seanna showed admin page work
+* Kee showed account page
+* Nick showed cart and checkout
+* Michael kept meeting notes
+
+## Artifacts
+* No additional
+
+## Direction
+* Team will continue coding
 * Team will again within a week
 
 <br/>
