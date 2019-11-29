@@ -27,12 +27,12 @@
 * **Acceptance Criteria:** Ability to load a previously generated bug set and download a company-validated testing script against that bug set.
 * **Story Points:** 1
 
-### 5.)	Name:	User Bug History
+### 5.)	Name:	User Bug History (**Not implemented**)
 * **User story:** As a Storefront Administrator, I need the view the history of a user, so that when I am assigning bugs I select different bugs for the user to test against.
 * **Acceptance Criteria:** Administrator accounts need to be able to select a user and see a list of bugs the user has encountered.
 * **Story Points:** 3
 
-### 6.)	Name:	User Bug Grading
+### 6.)	Name:	User Bug Grading (**Not implemented**)
 * **User story:** As a Storefront Administrator, I want to rate how my Testing Employee handled a specific bug, so I can determine which bugs were the most challenging and provide additional training opportunities to my team. 
 * **Acceptance Criteria:** Administrator accounts should be able to review a previous user bug assignment and add a rating or completion score. These scores should be available in other Administrator features, such as the history.
 * **Story Points:** 3
