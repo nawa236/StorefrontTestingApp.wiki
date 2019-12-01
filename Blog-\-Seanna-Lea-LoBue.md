@@ -1,3 +1,12 @@
+### 30 November 2019
+In the past two days I have finished both the assignment function, so the administrator can assign bugs to a user, as well as the first few requirements for the bug editing function. The bug editor allows you to save new bugs as well as retrieve and display bug information from the database. The next steps are: complete the update bug function, which will take the hidden ID input field in order to generate the correct function, and to build a new tab that will pull the user list and then display and allow the administrator to update the bug assignments. We suspect that this will be through changing the end date, which will effectively expire the bug assignment for that user. This last piece is a possible stretch goal, but its utility is clear.
+
+### 19 November 2019
+I have started the admin.php with functions to retrieve from the database the lists of bugs and users for use in the assignment and creation/editing tables. My goal for the admin tool is that it be a tab separated single sheet, so people can click on the tab and have it display content already generated within. Both this idea and the style sheet I am using for this are heavily based on the project I did in CS405, which also was in PHP.
+
+### 1 November 2019
+It is becoming apparent that the way I am used to thinking about databases based on both CS405 and my work experience has resulted in needing to explain the database logic to the team and make changes to ensure that everyone can store the information they need within the server. To this end I have been making changes to the database when requested, so the buildDatabase function can then create the appropriate tables regardless of who is running it and when.
+
 ### 31 October 2019
 I updated the buildDatabase.php to be a class, and made the requested changes to the authentication database for Eric. I tested that in my local environment by wiping my entire database and rebuilding it via the index.php file. There was a lot of back and forth before I was able to get everything put together within the class, so it would function as expected in the index file. Debugging php is still not my most favorite programming thing ever, but I am getting better at reading the error messages.
 
