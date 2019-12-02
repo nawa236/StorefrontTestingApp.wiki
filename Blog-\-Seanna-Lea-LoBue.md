@@ -1,3 +1,8 @@
+### 1 December 2019
+Well, I introduced an inadvertent bug in my code, but Michael caught it. I have made the tiny change that restored functionality. The bug was in the code that resets the bug assignment form. There is a hidden textarea that is only displayed when a bug assignment is being reviewed before saving. This code had either broken when I made changes yesterday or when I was adding additional comments to my code. Unfortunately, the placement of the error prevented the Save Assignment from executing, so it was critical to correct.
+
+In happier news, I finished the Update Bug feature. The only section that I have left is the stretch section where a user can have a bug assignment edited or deleted.
+
 ### 30 November 2019
 In the past two days I have finished both the assignment function, so the administrator can assign bugs to a user, as well as the first few requirements for the bug editing function. The bug editor allows you to save new bugs as well as retrieve and display bug information from the database. The next steps are: complete the update bug function, which will take the hidden ID input field in order to generate the correct function, and to build a new tab that will pull the user list and then display and allow the administrator to update the bug assignments. We suspect that this will be through changing the end date, which will effectively expire the bug assignment for that user. This last piece is a possible stretch goal, but its utility is clear.
 
