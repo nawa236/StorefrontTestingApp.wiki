@@ -1,3 +1,5 @@
+#### Current blog word count: 706
+
 ### 1 December 2019
 Well, I introduced an inadvertent bug in my code, but Michael caught it. I have made the tiny change that restored functionality. The bug was in the code that resets the bug assignment form. There is a hidden textarea that is only displayed when a bug assignment is being reviewed before saving. This code had either broken when I made changes yesterday or when I was adding additional comments to my code. Unfortunately, the placement of the error prevented the Save Assignment from executing, so it was critical to correct.
 
