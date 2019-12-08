@@ -97,7 +97,7 @@
 ## Direction
 * Team will continue coding
 * Team will continue working on architecture assignment
-* Team will again within 2 weeks
+* Team will meet again within 2 weeks
 
 <br/>
 
@@ -121,7 +121,7 @@
 
 ## Direction
 * Team will continue coding
-* Team will again within a week
+* Team will meet again within 2 weeks
 
 <br/>
 
@@ -146,6 +146,31 @@
 
 ## Direction
 * Team will continue coding
-* Team will again within a week
+* Team will meet again within 2 weeks
+
+<br/>
+
+# 12/1/2019
+
+## Meeting Minutes
+* Team went over current efforts
+* Team reviewed upcoming work
+* Team finalized bug design
+* Team drafted out planned bugs
+* Team discussed work left for coding assignment
+
+
+## Attributions
+* Michael showed off bugs he had made
+* Seanna showed finalized admin page
+* Nick showed cart and receipt revisions
+* Michael kept meeting notes
+
+## Artifacts
+* No additional
+
+## Direction
+* Team will continue coding
+* Team will finish up the coding assignment
 
 <br/>
