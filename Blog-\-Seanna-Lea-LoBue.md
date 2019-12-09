@@ -1,4 +1,7 @@
-#### Current blog word count: 706
+#### Current blog word count: 812
+
+### 8 December 2019
+I have updated the final version of the buildDatabase function, or more properly the populateTables function to include populating the bug table with the bugs we have created over the term. After dropping the entire schema on my machine, I opened the index.php in Chrome and was greeted by a login screen. In Workbench it appears that all of the bugs are properly displayed. My day job involves parsing a lot of CSV files, so I have to admit that I was expecting to need to make changes to either function itself or directly to the CSV file but no changes were needed. 
 
 ### 1 December 2019
 Well, I introduced an inadvertent bug in my code, but Michael caught it. I have made the tiny change that restored functionality. The bug was in the code that resets the bug assignment form. There is a hidden textarea that is only displayed when a bug assignment is being reviewed before saving. This code had either broken when I made changes yesterday or when I was adding additional comments to my code. Unfortunately, the placement of the error prevented the Save Assignment from executing, so it was critical to correct.
