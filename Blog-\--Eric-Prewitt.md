@@ -1,3 +1,12 @@
+# 12/12/19
+Project has been effectively turned over to customer. I noticed a small text message that was incorrect in register relating to forgot password, so I pushed a small update for it.
+
+If anything is needed from me in the future relating to the project, please contact me at eric@erprewitt.com.
+
+# 12/3/19
+Minor styling changes done to login, register, etc in the last couple days.
+# 12/1/19
+Small bugfixes on login.php and reverify.php were completed, as well as removal of the bug code from login.php due to inability to implement with current bug code scheme.
 # 11/30/19
 Fixed bug relating to logging in without having verified your account, added reverify.php which is linked if the user tries to login without having done the email verification and allows resending email verification link, and added initial name cookie bug to login.php.
 # 11/24/19
